@@ -1137,3 +1137,49 @@ document.addEventListener("DOMContentLoaded", () => {
     subcategory.dataset.featureLayoutBuilt = "true";
   });
 });
+
+
+// Copper Potz video autoplay when visible
+const restaurantVideo = document.querySelector("#copperRestaurantVideo");
+const soundToggle = document.querySelector("#videoSoundToggle");
+const soundIcon = document.querySelector("#videoSoundIcon");
+
+if (restaurantVideo) {
+
+    const videoObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+
+            if (entry.isIntersecting && entry.intersectionRatio >= 0.5) {
+
+                restaurantVideo.play().catch(error => {
+                    console.log("Video autoplay was prevented:", error);
+                });
+
+            } else {
+                restaurantVideo.pause();
+            }
+
+        });
+    }, {
+        threshold: [0, 0.5, 1]
+    });
+
+    videoObserver.observe(restaurantVideo);
+
+    // Mute / unmute button
+    if (soundToggle && soundIcon) {
+
+        soundToggle.addEventListener("click", () => {
+
+            restaurantVideo.muted = !restaurantVideo.muted;
+
+            soundIcon.textContent = restaurantVideo.muted ? "🔇" : "🔊";
+
+            soundToggle.setAttribute(
+                "aria-label",
+                restaurantVideo.muted ? "Unmute video" : "Mute video"
+            );
+
+        });
+    }
+}

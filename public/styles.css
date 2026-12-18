@@ -2374,6 +2374,137 @@ textarea:focus {
     font-size: 11px
 }
 
+
+/* Copper Potz - Centred Video Section */
+
+.copper-video-section {
+    display: block !important;
+    width: 100%;
+    padding: 65px 20px;
+    background: #ffff;
+    box-sizing: border-box;
+}
+
+.copper-video-container {
+    display: block !important;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto !important;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.copper-video-heading {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto 30px !important;
+    text-align: center;
+}
+
+.copper-video-heading .copper-eyebrow {
+    display: block;
+    color: #b7864c;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    margin-bottom: 12px;
+}
+
+.copper-video-heading h2 {
+    margin: 0 0 12px;
+    color: #263e2e;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(29px, 3.5vw, 40px);
+    line-height: 1.25;
+}
+
+.copper-video-heading h2 em {
+    color: #b7864c;
+}
+
+.copper-video-heading p {
+    margin: 0 auto;
+    max-width: 540px;
+    color: #77766f;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.copper-video-wrapper {
+    position: relative;
+    display: block !important;
+    width: 100% !important;
+    max-width: 760px !important;
+    margin: 0 auto !important;
+    padding: 0;
+    overflow: hidden;
+    border-radius: 14px;
+    background: #18271e;
+    box-shadow: 0 12px 30px rgba(38, 62, 46, 0.12);
+    box-sizing: border-box;
+}
+
+.copper-restaurant-video {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: #18271e;
+}
+
+@media (max-width: 600px) {
+    .copper-video-section {
+        padding: 45px 18px;
+    }
+
+    .copper-video-heading {
+        margin-bottom: 22px !important;
+    }
+
+    .copper-video-wrapper {
+        border-radius: 10px;
+    }
+}
+
+/* Final video appearance adjustments */
+
+.copper-video-wrapper {
+    position: relative;
+    overflow: hidden;
+    border-radius: 14px;
+    background: #18271e;
+    line-height: 0;
+}
+
+.copper-restaurant-video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    margin: 0;
+    vertical-align: middle;
+}
+
+.video-sound-toggle {
+    position: absolute;
+    right: 16px;
+    bottom: 16px;
+    left: auto;
+    top: auto;
+    z-index: 5;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,.4);
+    background: rgba(24,39,30,.85);
+    color: #fff;
+    cursor: pointer;
+}
+
+
 .signature-section,
 .values-section,
 .occasions-section,
