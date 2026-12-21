@@ -4874,7 +4874,7 @@ body.gallery-open {
     align-items: center;
     background:
         linear-gradient(90deg, rgba(16, 37, 27, .92), rgba(16, 37, 27, .35)),
-        url("./Images/Banquet Hall.png") center/cover no-repeat;
+        url("./Images/Banquet Hall.webp") center/cover no-repeat;
     color: white;
 }
 
